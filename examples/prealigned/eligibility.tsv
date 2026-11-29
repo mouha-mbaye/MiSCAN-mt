@@ -1,0 +1,2 @@
+candidate_subject_id	group	locus	cutoff	scenario	analytical_status	analytical_reason
+example_subject	example	MTCYB	0.02	primary	eligible_mtDNA	robust_mt_support

@@ -1,0 +1,12 @@
+snv:
+  phred_thresholds: "20,25,30"
+indel:
+  flank_window: 5
+  minimum_flank_phred: 20
+  repeat_window: 10
+  maximum_motif_length: 3
+  minimum_repeat_units: 3
+  local_alignment_window: 25
+  local_gap_opening: 5
+  local_gap_extension: 2
+unexpected_indel_frequency_threshold: 0.10

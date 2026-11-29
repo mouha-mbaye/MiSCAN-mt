@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 537" width="1080" height="537" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-labelledby="circular-alignment-title circular-alignment-description">
+  <title id="circular-alignment-title">Circular alignment and canonical projection</title>
+  <desc id="circular-alignment-description">A single D-loop read crosses the 16569/1 junction of the circular rCRS. It aligns continuously on the rotated reference and projects onto both ends of the linear canonical coordinate system, from position 1 to 16569.</desc>
+  <rect x="0" y="0" width="1080" height="537" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+  <text x="540.0" y="52" font-size="36" font-weight="700" text-anchor="middle" fill="#173B57">Circular alignment and canonical projection</text>
+  <text x="540.0" y="87" font-size="22" font-weight="400" text-anchor="middle" fill="#173B57">D-loop amplicon spanning the rCRS origin</text>
+  <rect x="24" y="108" width="1032" height="302" rx="15" fill="#FFFFFF" stroke="#EAF1F5" stroke-width="1.6" />
+  <rect x="24" y="108" width="316" height="65" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+  <circle cx="48" cy="140.5" r="15" fill="#173B57" />
+  <text x="48" y="146.5" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+  <text x="72" y="135.16666666666666" font-size="20" font-weight="700" text-anchor="start" fill="#173B57">
+    <tspan x="72" y="135.16666666666666">Circular mitochondrial</tspan>
+    <tspan x="72" y="159.16666666666666">reference</tspan>
+  </text>
+  <rect x="382" y="108" width="316" height="65" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+  <circle cx="406" cy="140.5" r="15" fill="#173B57" />
+  <text x="406" y="146.5" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+  <text x="430" y="135.16666666666666" font-size="20" font-weight="700" text-anchor="start" fill="#173B57">
+    <tspan x="430" y="135.16666666666666">Rotated reference</tspan>
+    <tspan x="430" y="159.16666666666666">alignment</tspan>
+  </text>
+  <rect x="740" y="108" width="316" height="65" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+  <circle cx="764" cy="140.5" r="15" fill="#173B57" />
+  <text x="764" y="146.5" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">C</text>
+  <text x="788" y="135.16666666666666" font-size="20" font-weight="700" text-anchor="start" fill="#173B57">
+    <tspan x="788" y="135.16666666666666">Canonical coordinate</tspan>
+    <tspan x="788" y="159.16666666666666">projection</tspan>
+  </text>
+  <g id="circular-reference">
+    <circle cx="180" cy="280" r="63" fill="none" stroke="#173B57" stroke-width="8.5" />
+    <path id="circular-amplicon" d="M 133.182 237.845 A 63 63 0 0 1 226.818 237.845" fill="none" stroke="#168A91" stroke-width="11" />
+    <line x1="180" y1="208" x2="180" y2="226" stroke="#D39B42" stroke-width="4" id="circular-origin" />
+    <text x="180" y="200" font-size="21" font-weight="400" text-anchor="middle" fill="#173B57">16569 / 1</text>
+    <text x="180" y="279" font-size="27" font-weight="700" text-anchor="middle" fill="#173B57">rCRS</text>
+    <text x="180" y="305" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">16,569 bp</text>
+    <text x="180" y="376" font-size="22" font-weight="400" text-anchor="middle" fill="#173B57">Origin-spanning read</text>
+  </g>
+  <g id="rotated-reference">
+    <line x1="429" y1="280" x2="651" y2="280" stroke="#173B57" stroke-width="11" id="rotated-reference-bar" />
+    <line x1="475" y1="280" x2="601" y2="280" stroke="#168A91" stroke-width="11" id="rotated-amplicon" />
+    <line x1="540" y1="270" x2="540" y2="290" stroke="#D39B42" stroke-width="4" id="rotated-origin" />
+    <text x="540" y="254" font-size="21" font-weight="400" text-anchor="middle" fill="#173B57">16569 / 1</text>
+    <text x="540" y="376" font-size="21" font-weight="400" text-anchor="middle" fill="#173B57">Continuous alignment interval</text>
+  </g>
+  <g id="canonical-reference">
+    <line x1="794" y1="280" x2="1016" y2="280" stroke="#173B57" stroke-width="11" id="canonical-reference-bar" />
+    <line x1="794" y1="280" x2="855" y2="280" stroke="#168A91" stroke-width="11" id="canonical-amplicon-at-1" />
+    <line x1="951" y1="280" x2="1016" y2="280" stroke="#168A91" stroke-width="11" id="canonical-amplicon-at-16569" />
+    <line x1="794" y1="272" x2="794" y2="295" stroke="#173B57" stroke-width="1.7" />
+    <text x="794" y="322" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">1</text>
+    <line x1="1016" y1="272" x2="1016" y2="295" stroke="#173B57" stroke-width="1.7" />
+    <text x="1016" y="322" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">16569</text>
+    <text x="905.0" y="368" font-size="22" font-weight="400" text-anchor="middle" fill="#173B57">
+      <tspan x="905.0" y="368">Two fragments of the</tspan>
+      <tspan x="905.0" y="393">same alignment</tspan>
+    </text>
+  </g>
+  <defs>
+    <marker id="coordinate-arrow-tip" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 12 5 L 0 10 Z" fill="#64748B" />
+    </marker>
+  </defs>
+  <line x1="269" y1="280" x2="406" y2="280" stroke="#64748B" stroke-width="2" id="reference-rotation" marker-end="url(#coordinate-arrow-tip)" />
+  <text x="337.5" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">
+    <tspan x="337.5" y="237">Reference</tspan>
+    <tspan x="337.5" y="261">rotation</tspan>
+  </text>
+  <line x1="670" y1="280" x2="777" y2="280" stroke="#64748B" stroke-width="2" id="canonical-projection" marker-end="url(#coordinate-arrow-tip)" />
+  <text x="723.5" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">
+    <tspan x="723.5" y="237">Canonical</tspan>
+    <tspan x="723.5" y="261">projection</tspan>
+  </text>
+  <g id="coordinate-legend">
+    <rect x="24" y="431" width="1032" height="54" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+    <line x1="48" y1="458" x2="75" y2="458" stroke="#173B57" stroke-width="7" stroke-linecap="round" />
+    <text x="87" y="465" font-size="20" font-weight="400" text-anchor="start" fill="#173B57">Mitochondrial reference</text>
+    <line x1="380" y1="458" x2="407" y2="458" stroke="#168A91" stroke-width="7" stroke-linecap="round" />
+    <text x="419" y="465" font-size="20" font-weight="400" text-anchor="start" fill="#173B57">Origin-spanning read interval</text>
+    <line x1="800" y1="458" x2="827" y2="458" stroke="#D39B42" stroke-width="7" stroke-linecap="round" />
+    <text x="839" y="465" font-size="20" font-weight="400" text-anchor="start" fill="#173B57">Canonical origin</text>
+  </g>
+  <text x="540.0" y="517" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">Schematic representation — not to scale.</text>
+</svg>

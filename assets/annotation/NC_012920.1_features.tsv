@@ -1,0 +1,39 @@
+feature_type	feature_name	gene_symbol	start	end	strand	circular	transl_table	protein_id	notes
+control_region	D-loop/control region	NA	16024	576	-	TRUE	NA	NA	GenBank D-loop complement(join(16024..16569,1..576))
+tRNA	tRNA-Phe	MT-TF	577	647	+	FALSE	NA	NA	TRNF
+rRNA	12S ribosomal RNA	MT-RNR1	648	1601	+	FALSE	NA	NA	RNR1
+tRNA	tRNA-Val	MT-TV	1602	1670	+	FALSE	NA	NA	TRNV
+rRNA	16S ribosomal RNA	MT-RNR2	1671	3229	+	FALSE	NA	NA	RNR2
+tRNA	tRNA-Leu1	MT-TL1	3230	3304	+	FALSE	NA	NA	TRNL1
+CDS	NADH dehydrogenase subunit 1	MT-ND1	3307	4262	+	FALSE	2	YP_003024026.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-Ile	MT-TI	4263	4331	+	FALSE	NA	NA	TRNI
+tRNA	tRNA-Gln	MT-TQ	4329	4400	-	FALSE	NA	NA	TRNQ
+tRNA	tRNA-Met	MT-TM	4402	4469	+	FALSE	NA	NA	TRNM
+CDS	NADH dehydrogenase subunit 2	MT-ND2	4470	5511	+	FALSE	2	YP_003024027.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-Trp	MT-TW	5512	5579	+	FALSE	NA	NA	TRNW
+tRNA	tRNA-Ala	MT-TA	5587	5655	-	FALSE	NA	NA	TRNA
+tRNA	tRNA-Asn	MT-TN	5657	5729	-	FALSE	NA	NA	TRNN
+tRNA	tRNA-Cys	MT-TC	5761	5826	-	FALSE	NA	NA	TRNC
+tRNA	tRNA-Tyr	MT-TY	5826	5891	-	FALSE	NA	NA	TRNY
+CDS	Cytochrome c oxidase subunit I	MT-CO1	5904	7445	+	FALSE	2	YP_003024028.1	NA
+tRNA	tRNA-Ser1	MT-TS1	7446	7514	-	FALSE	NA	NA	TRNS1
+tRNA	tRNA-Asp	MT-TD	7518	7585	+	FALSE	NA	NA	TRND
+CDS	Cytochrome c oxidase subunit II	MT-CO2	7586	8269	+	FALSE	2	YP_003024029.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-Lys	MT-TK	8295	8364	+	FALSE	NA	NA	TRNK
+CDS	ATP synthase F0 subunit 8	MT-ATP8	8366	8572	+	FALSE	2	YP_003024030.1	Overlaps MT-ATP6
+CDS	ATP synthase F0 subunit 6	MT-ATP6	8527	9207	+	FALSE	2	YP_003024031.1	Overlaps MT-ATP8
+CDS	Cytochrome c oxidase subunit III	MT-CO3	9207	9990	+	FALSE	2	YP_003024032.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-Gly	MT-TG	9991	10058	+	FALSE	NA	NA	TRNG
+CDS	NADH dehydrogenase subunit 3	MT-ND3	10059	10404	+	FALSE	2	YP_003024033.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-Arg	MT-TR	10405	10469	+	FALSE	NA	NA	TRNR
+CDS	NADH dehydrogenase subunit 4L	MT-ND4L	10470	10766	+	FALSE	2	YP_003024034.1	Overlaps MT-ND4
+CDS	NADH dehydrogenase subunit 4	MT-ND4	10760	12137	+	FALSE	2	YP_003024035.1	Incomplete stop completed post-transcriptionally
+tRNA	tRNA-His	MT-TH	12138	12206	+	FALSE	NA	NA	TRNH
+tRNA	tRNA-Ser2	MT-TS2	12207	12265	+	FALSE	NA	NA	TRNS2
+tRNA	tRNA-Leu2	MT-TL2	12266	12336	+	FALSE	NA	NA	TRNL2
+CDS	NADH dehydrogenase subunit 5	MT-ND5	12337	14148	+	FALSE	2	YP_003024036.1	NA
+CDS	NADH dehydrogenase subunit 6	MT-ND6	14149	14673	-	FALSE	2	YP_003024037.1	NA
+tRNA	tRNA-Glu	MT-TE	14674	14742	-	FALSE	NA	NA	TRNE
+CDS	Cytochrome b	MT-CYB	14747	15887	+	FALSE	2	YP_003024038.1	TAA stop completed by addition of 3-prime A residues; transl_except position 15887 TERM
+tRNA	tRNA-Thr	MT-TT	15888	15953	+	FALSE	NA	NA	TRNT
+tRNA	tRNA-Pro	MT-TP	15956	16023	-	FALSE	NA	NA	TRNP

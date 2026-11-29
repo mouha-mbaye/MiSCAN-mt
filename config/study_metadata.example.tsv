@@ -1,0 +1,7 @@
+source_file	filename	candidate_subject_id	group	locus
+reads/subject01_DLOOP_F.ab1	subject01_DLOOP_F.ab1	subject_01	group_A	DLOOP
+reads/subject01_DLOOP_R.ab1	subject01_DLOOP_R.ab1	subject_01	group_A	DLOOP
+reads/subject01_MTCYB_F.ab1	subject01_MTCYB_F.ab1	subject_01	group_A	MTCYB
+reads/subject01_MTCYB_R.ab1	subject01_MTCYB_R.ab1	subject_01	group_A	MTCYB
+reads/subject02_DLOOP_F.ab1	subject02_DLOOP_F.ab1	subject_02	group_B	DLOOP
+reads/subject02_MTCYB_F.ab1	subject02_MTCYB_F.ab1	subject_02	group_B	MTCYB

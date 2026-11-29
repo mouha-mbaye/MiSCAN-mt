@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use MiSCAN-mt in your research, please cite this software using the following metadata."
+title: "MiSCAN-mt"
+type: software
+authors:
+  - family-names: Mbaye
+    given-names: Mouhamed
+  - family-names: Mbaye
+    given-names: Fatimata
+version: "1.0.0"
+license: MIT
+abstract: "MiSCAN-mt (Mitochondrial Sanger Callability Analysis and NUMT screening) is a research workflow for mitochondrial DNA analysis from Sanger sequencing data. It combines mitochondrial and nuclear alignment evidence, subject-locus analytical eligibility, individual read contribution, reference-relative variant calling, position-specific callability, and Frozen v3 chromatographic screening."
+keywords:
+  - mitochondrial DNA
+  - Sanger sequencing
+  - NUMT
+  - variant calling
+  - callability
+  - chromatographic screening
+  - heteroplasmy
+  - bioinformatics
+  - reproducibility
+repository-code: "https://github.com/mouha-mbaye/MiSCAN-mt"
+doi: "10.5281/zenodo.24658594"
+date-released: "2026-11-29"

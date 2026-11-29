@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" width="1080" height="760" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-labelledby="screening-hierarchy-title screening-hierarchy-description">
+  <title id="screening-hierarchy-title">Frozen v3 screening hierarchy</title>
+  <desc id="screening-hierarchy-description">The illustrative screening sets nest in order: 750 decoded base calls, 600 in scope, 500 evaluable, 20 candidates and 5 high-confidence signals. Four event proportions use their respective in-scope, evaluable or candidate denominators.</desc>
+  <rect x="0" y="0" width="1080" height="760" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+  <text x="540.0" y="52" font-size="36" font-weight="700" text-anchor="middle" fill="#173B57">Frozen v3 screening hierarchy</text>
+  <text x="540.0" y="87" font-size="22" font-weight="400" text-anchor="middle" fill="#173B57">Illustrative event counts and screening denominators</text>
+  <g id="panel-a">
+    <rect x="25" y="112" width="502" height="514" rx="16" fill="#FFFFFF" stroke="#EAF1F5" stroke-width="1.6" />
+    <rect x="25" y="112" width="502" height="54" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+    <circle cx="49" cy="139.0" r="15" fill="#173B57" />
+    <text x="49" y="145.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+    <text x="73" y="146.66666666666666" font-size="23" font-weight="700" text-anchor="start" fill="#173B57">Screening decision hierarchy</text>
+    <g id="nested-sets">
+      <g data-count="750">
+        <rect x="43" y="185" width="467" height="323" rx="12" fill="#EAF1F5" stroke="#64748B" stroke-width="1.65" />
+        <text x="57" y="218" font-size="21" font-weight="700" text-anchor="start" fill="#173B57">Decoded base calls</text>
+        <text x="497" y="218" font-size="21" font-weight="400" text-anchor="end" fill="#173B57">n = 750</text>
+        <g data-count="600">
+          <rect x="56" y="237" width="441" height="261" rx="12" fill="#E1EBF3" stroke="#64748B" stroke-width="1.65" />
+          <text x="70" y="270" font-size="21" font-weight="700" text-anchor="start" fill="#173B57">In-scope events</text>
+          <text x="484" y="270" font-size="21" font-weight="400" text-anchor="end" fill="#173B57">n = 600</text>
+          <g data-count="500">
+            <rect x="69" y="289" width="415" height="199" rx="12" fill="#DDEFEF" stroke="#168A91" stroke-width="1.65" />
+            <text x="83" y="322" font-size="21" font-weight="700" text-anchor="start" fill="#173B57">Evaluable events</text>
+            <text x="471" y="322" font-size="21" font-weight="400" text-anchor="end" fill="#173B57">n = 500</text>
+            <g data-count="20">
+              <rect x="82" y="341" width="389" height="137" rx="9" fill="#F8EDD9" stroke="#D39B42" stroke-width="1.65" />
+              <text x="96" y="374" font-size="21" font-weight="700" text-anchor="start" fill="#173B57">Candidate signals</text>
+              <text x="458" y="374" font-size="21" font-weight="400" text-anchor="end" fill="#173B57">n = 20</text>
+              <g data-count="5">
+                <rect x="95" y="393" width="363" height="75" rx="9" fill="#D39B42" stroke="#173B57" stroke-width="1.65" />
+                <text x="109" y="426" font-size="20" font-weight="700" text-anchor="start" fill="#173B57">High-confidence subset</text>
+                <text x="445" y="426" font-size="21" font-weight="400" text-anchor="end" fill="#173B57">n = 5</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text x="275" y="538" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">
+      <tspan x="275" y="538">Conceptual hierarchy — areas are not</tspan>
+      <tspan x="275" y="562">proportional to event counts.</tspan>
+    </text>
+    <text x="275" y="589" font-size="18.5" font-weight="400" text-anchor="middle" fill="#173B57">150 outside scope  ·  100 in scope, non-evaluable</text>
+    <text x="275" y="612" font-size="18.5" font-weight="400" text-anchor="middle" fill="#173B57">480 evaluable, non-candidate  ·  15 candidate-only</text>
+  </g>
+  <g id="panel-b">
+    <rect x="549" y="112" width="506" height="514" rx="16" fill="#FFFFFF" stroke="#EAF1F5" stroke-width="1.6" />
+    <rect x="549" y="112" width="506" height="54" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+    <circle cx="573" cy="139.0" r="15" fill="#173B57" />
+    <text x="573" y="145.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+    <text x="597" y="146.16666666666666" font-size="21.5" font-weight="700" text-anchor="start" fill="#173B57">Interpreting screening denominators</text>
+    <g data-numerator="500" data-denominator="600">
+      <rect x="566" y="185" width="472" height="92" rx="11" fill="#EAF1F5" stroke="#EAF1F5" stroke-width="1.2" fill-opacity="0.66" />
+      <line x1="877" y1="198" x2="877" y2="264" stroke="#64748B" stroke-width="1.2" opacity="0.55" />
+      <text x="584" y="237.0" font-size="20.5" font-weight="700" text-anchor="start" fill="#173B57">In-scope evaluability</text>
+      <text x="958" y="219" font-size="24" font-weight="400" text-anchor="middle" fill="#173B57">500 / 600</text>
+      <text x="958" y="258" font-size="35" font-weight="700" text-anchor="middle" fill="#168A91">83.3%</text>
+    </g>
+    <g data-numerator="20" data-denominator="500">
+      <rect x="566" y="291" width="472" height="92" rx="11" fill="#EAF1F5" stroke="#EAF1F5" stroke-width="1.2" fill-opacity="0.66" />
+      <line x1="877" y1="304" x2="877" y2="370" stroke="#64748B" stroke-width="1.2" opacity="0.55" />
+      <text x="584" y="330.5" font-size="20.5" font-weight="700" text-anchor="start" fill="#173B57">
+        <tspan x="584" y="330.5">Candidate proportion</tspan>
+        <tspan x="584" y="355.5">among evaluable events</tspan>
+      </text>
+      <text x="958" y="325" font-size="24" font-weight="400" text-anchor="middle" fill="#173B57">20 / 500</text>
+      <text x="958" y="364" font-size="35" font-weight="700" text-anchor="middle" fill="#168A91">4%</text>
+    </g>
+    <g data-numerator="5" data-denominator="500">
+      <rect x="566" y="397" width="472" height="92" rx="11" fill="#EAF1F5" stroke="#EAF1F5" stroke-width="1.2" fill-opacity="0.66" />
+      <line x1="877" y1="410" x2="877" y2="476" stroke="#64748B" stroke-width="1.2" opacity="0.55" />
+      <text x="584" y="424.0" font-size="20.5" font-weight="700" text-anchor="start" fill="#173B57">
+        <tspan x="584" y="424.0">High-confidence</tspan>
+        <tspan x="584" y="449.0">proportion among</tspan>
+        <tspan x="584" y="474.0">evaluable events</tspan>
+      </text>
+      <text x="958" y="431" font-size="24" font-weight="400" text-anchor="middle" fill="#173B57">5 / 500</text>
+      <text x="958" y="470" font-size="35" font-weight="700" text-anchor="middle" fill="#168A91">1%</text>
+    </g>
+    <g data-numerator="5" data-denominator="20">
+      <rect x="566" y="503" width="472" height="92" rx="11" fill="#EAF1F5" stroke="#EAF1F5" stroke-width="1.2" fill-opacity="0.66" />
+      <line x1="877" y1="516" x2="877" y2="582" stroke="#64748B" stroke-width="1.2" opacity="0.55" />
+      <text x="584" y="542.5" font-size="20.5" font-weight="700" text-anchor="start" fill="#173B57">
+        <tspan x="584" y="542.5">High-confidence among</tspan>
+        <tspan x="584" y="567.5">candidate events</tspan>
+      </text>
+      <text x="958" y="537" font-size="24" font-weight="400" text-anchor="middle" fill="#173B57">5 / 20</text>
+      <text x="958" y="576" font-size="35" font-weight="700" text-anchor="middle" fill="#168A91">25%</text>
+    </g>
+  </g>
+  <rect x="25" y="644" width="1030" height="92" rx="13" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+  <text x="540.0" y="672" font-size="23" font-weight="700" text-anchor="middle" fill="#173B57">High-confidence signals are a subset of candidate signals.</text>
+  <text x="540.0" y="700" font-size="21" font-weight="400" text-anchor="middle" fill="#173B57">Non-evaluable events are not evaluated negative observations.</text>
+  <text x="540.0" y="724" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">Chromatographic screening, not molecular confirmation.</text>
+</svg>

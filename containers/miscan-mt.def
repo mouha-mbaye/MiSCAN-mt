@@ -1,0 +1,58 @@
+Bootstrap: docker
+From: rocker/r-ver:4.5.1
+
+%labels
+    Software MiSCAN-mt
+    Version 1.0.0
+    Bioconductor 3.21
+    Minimap2 2.31-r1302
+
+%post
+    set -eu
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get update
+    apt-get install --no-install-recommends -y bzip2 ca-certificates curl python3 \
+        libbz2-dev libcurl4-openssl-dev libicu-dev liblzma-dev libssl-dev libxml2-dev libuv1-dev zlib1g-dev
+    rm -rf /var/lib/apt/lists/*
+    Rscript --vanilla - <<'R'
+    # Rocker R 4.5.1 uses Ubuntu 24.04; use matching CRAN binaries when available.
+    options(repos = c(CRAN="https://packagemanager.posit.co/cran/__linux__/noble/latest"), Ncpus=1L)
+    install.packages("BiocManager")
+    BiocManager::install(version="3.21", ask=FALSE, update=FALSE)
+    repos <- BiocManager::repositories()
+    bioc <- unname(repos["BioCsoft"])
+    locked <- c(sangerseqR="1.44.0", Biostrings="2.76.0", ggplot2="4.0.0",
+                dplyr="1.1.4", readr="2.1.5", tidyr="1.3.1", yaml="2.3.10", jsonlite="2.0.0")
+    install.packages(c("sangerseqR", "Biostrings", "ggplot2", "dplyr", "readr", "tidyr",
+                       "yaml", "jsonlite"), repos=repos, type="source")
+    for (p in names(locked)) {
+      v <- locked[[p]]
+      if (!requireNamespace(p, quietly=TRUE) || as.character(packageVersion(p)) != v) {
+        file <- paste0(p, "_", v, ".tar.gz")
+        url <- if (p %in% c("sangerseqR", "Biostrings"))
+          paste0(bioc, "/src/contrib/", file) else
+          paste0("https://cloud.r-project.org/src/contrib/Archive/", p, "/", file)
+        install.packages(url, repos=NULL, type="source")
+      }
+    }
+R
+    curl --fail --location --retry 2 --max-time 120 \
+        https://github.com/lh3/minimap2/releases/download/v2.31/minimap2-2.31_x64-linux.tar.bz2 \
+        --output /tmp/minimap2.tar.bz2
+    echo '300bc287f05eb890c6211fa7db043ce98320a401621fadd1cfdbeabd1a6e4ab5  /tmp/minimap2.tar.bz2' | sha256sum --check
+    tar --no-same-owner -xjf /tmp/minimap2.tar.bz2 -C /opt
+    ln -s /opt/minimap2-2.31_x64-linux/minimap2 /usr/local/bin/minimap2
+    rm /tmp/minimap2.tar.bz2
+
+%environment
+    export LANG=C.UTF-8
+    export LC_ALL=C.UTF-8
+
+%test
+    set -eu
+    python3 --version
+    test "$(minimap2 --version)" = "2.31-r1302"
+    Rscript --vanilla -e 'want <- c(sangerseqR="1.44.0", Biostrings="2.76.0", ggplot2="4.0.0", dplyr="1.1.4", readr="2.1.5", tidyr="1.3.1", yaml="2.3.10", jsonlite="2.0.0"); have <- vapply(names(want), function(p) as.character(packageVersion(p)), ""); print(have); stopifnot(identical(want,have), getRversion()=="4.5.1"); library(sangerseqR); library(Biostrings); library(ggplot2); library(dplyr); library(readr); library(tidyr); library(yaml); library(jsonlite)'
+
+%runscript
+    exec Rscript "$@"

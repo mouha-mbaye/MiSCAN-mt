@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 632" width="1080" height="632" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-labelledby="callability-title callability-description">
+  <title id="callability-title">Understanding position-specific callability</title>
+  <desc id="callability-description">A grid shows 15 variant, 45 reference, and 40 non-callable observations. The same 15 variants give 15% among 100 eligible subjects and 25% among 60 callable subjects.</desc>
+  <rect x="0" y="0" width="1080" height="632" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6" />
+  <text x="540.0" y="52" font-size="36" font-weight="700" text-anchor="middle" fill="#173B57">Understanding position-specific callability</text>
+  <text x="540.0" y="87" font-size="22" font-weight="400" text-anchor="middle" fill="#173B57">Illustrative example: 100 eligible subjects at a given rCRS position</text>
+  <g id="position-level-observations">
+    <rect x="25" y="115" width="504" height="394" rx="16" fill="#FFFFFF" stroke="#EAF1F5" stroke-width="1.6" />
+    <rect x="25" y="115" width="504" height="54" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+    <circle cx="49" cy="142.0" r="15" fill="#173B57" />
+    <text x="49" y="148.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+    <text x="73" y="149.66666666666666" font-size="23" font-weight="700" text-anchor="start" fill="#173B57">Position-level observations</text>
+    <rect x="48" y="184" width="258" height="153" rx="12" fill="#EAF1F5" stroke="#168A91" stroke-width="1.6" fill-opacity="0.45" />
+    <rect x="48" y="340" width="258" height="97" rx="12" fill="#EAF1F5" stroke="#BEC7CF" stroke-width="1.6" fill-opacity="0.45" />
+    <line x1="306" y1="259" x2="322" y2="259" stroke="#168A91" stroke-width="1.8" />
+    <text x="332" y="237" font-size="22" font-weight="400" text-anchor="start" fill="#173B57">
+      <tspan x="332" y="237">Callable</tspan>
+      <tspan x="332" y="263">subjects</tspan>
+      <tspan x="332" y="289">(n = 60)</tspan>
+    </text>
+    <line x1="306" y1="388" x2="322" y2="388" stroke="#64748B" stroke-width="1.8" />
+    <text x="332" y="366" font-size="22" font-weight="400" text-anchor="start" fill="#173B57">
+      <tspan x="332" y="366">Non-callable</tspan>
+      <tspan x="332" y="392">subjects</tspan>
+      <tspan x="332" y="418">(n = 40)</tspan>
+    </text>
+    <g id="subject-grid" aria-label="Ten rows of ten subjects">
+      <polygon points="69,194.5 78.5,204 69,213.5 59.5,204" fill="#D39B42" data-state="variant" data-subject="1" />
+      <polygon points="93,194.5 102.5,204 93,213.5 83.5,204" fill="#D39B42" data-state="variant" data-subject="2" />
+      <polygon points="117,194.5 126.5,204 117,213.5 107.5,204" fill="#D39B42" data-state="variant" data-subject="3" />
+      <polygon points="141,194.5 150.5,204 141,213.5 131.5,204" fill="#D39B42" data-state="variant" data-subject="4" />
+      <polygon points="165,194.5 174.5,204 165,213.5 155.5,204" fill="#D39B42" data-state="variant" data-subject="5" />
+      <polygon points="189,194.5 198.5,204 189,213.5 179.5,204" fill="#D39B42" data-state="variant" data-subject="6" />
+      <polygon points="213,194.5 222.5,204 213,213.5 203.5,204" fill="#D39B42" data-state="variant" data-subject="7" />
+      <polygon points="237,194.5 246.5,204 237,213.5 227.5,204" fill="#D39B42" data-state="variant" data-subject="8" />
+      <polygon points="261,194.5 270.5,204 261,213.5 251.5,204" fill="#D39B42" data-state="variant" data-subject="9" />
+      <polygon points="285,194.5 294.5,204 285,213.5 275.5,204" fill="#D39B42" data-state="variant" data-subject="10" />
+      <polygon points="69,218.5 78.5,228 69,237.5 59.5,228" fill="#D39B42" data-state="variant" data-subject="11" />
+      <polygon points="93,218.5 102.5,228 93,237.5 83.5,228" fill="#D39B42" data-state="variant" data-subject="12" />
+      <polygon points="117,218.5 126.5,228 117,237.5 107.5,228" fill="#D39B42" data-state="variant" data-subject="13" />
+      <polygon points="141,218.5 150.5,228 141,237.5 131.5,228" fill="#D39B42" data-state="variant" data-subject="14" />
+      <polygon points="165,218.5 174.5,228 165,237.5 155.5,228" fill="#D39B42" data-state="variant" data-subject="15" />
+      <circle cx="189" cy="228" r="7.6" fill="#168A91" data-state="reference" data-subject="16" />
+      <circle cx="213" cy="228" r="7.6" fill="#168A91" data-state="reference" data-subject="17" />
+      <circle cx="237" cy="228" r="7.6" fill="#168A91" data-state="reference" data-subject="18" />
+      <circle cx="261" cy="228" r="7.6" fill="#168A91" data-state="reference" data-subject="19" />
+      <circle cx="285" cy="228" r="7.6" fill="#168A91" data-state="reference" data-subject="20" />
+      <circle cx="69" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="21" />
+      <circle cx="93" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="22" />
+      <circle cx="117" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="23" />
+      <circle cx="141" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="24" />
+      <circle cx="165" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="25" />
+      <circle cx="189" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="26" />
+      <circle cx="213" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="27" />
+      <circle cx="237" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="28" />
+      <circle cx="261" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="29" />
+      <circle cx="285" cy="252" r="7.6" fill="#168A91" data-state="reference" data-subject="30" />
+      <circle cx="69" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="31" />
+      <circle cx="93" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="32" />
+      <circle cx="117" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="33" />
+      <circle cx="141" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="34" />
+      <circle cx="165" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="35" />
+      <circle cx="189" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="36" />
+      <circle cx="213" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="37" />
+      <circle cx="237" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="38" />
+      <circle cx="261" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="39" />
+      <circle cx="285" cy="276" r="7.6" fill="#168A91" data-state="reference" data-subject="40" />
+      <circle cx="69" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="41" />
+      <circle cx="93" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="42" />
+      <circle cx="117" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="43" />
+      <circle cx="141" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="44" />
+      <circle cx="165" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="45" />
+      <circle cx="189" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="46" />
+      <circle cx="213" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="47" />
+      <circle cx="237" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="48" />
+      <circle cx="261" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="49" />
+      <circle cx="285" cy="300" r="7.6" fill="#168A91" data-state="reference" data-subject="50" />
+      <circle cx="69" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="51" />
+      <circle cx="93" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="52" />
+      <circle cx="117" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="53" />
+      <circle cx="141" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="54" />
+      <circle cx="165" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="55" />
+      <circle cx="189" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="56" />
+      <circle cx="213" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="57" />
+      <circle cx="237" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="58" />
+      <circle cx="261" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="59" />
+      <circle cx="285" cy="324" r="7.6" fill="#168A91" data-state="reference" data-subject="60" />
+      <rect x="61.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="61" />
+      <rect x="85.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="62" />
+      <rect x="109.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="63" />
+      <rect x="133.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="64" />
+      <rect x="157.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="65" />
+      <rect x="181.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="66" />
+      <rect x="205.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="67" />
+      <rect x="229.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="68" />
+      <rect x="253.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="69" />
+      <rect x="277.5" y="340.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="70" />
+      <rect x="61.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="71" />
+      <rect x="85.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="72" />
+      <rect x="109.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="73" />
+      <rect x="133.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="74" />
+      <rect x="157.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="75" />
+      <rect x="181.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="76" />
+      <rect x="205.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="77" />
+      <rect x="229.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="78" />
+      <rect x="253.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="79" />
+      <rect x="277.5" y="364.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="80" />
+      <rect x="61.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="81" />
+      <rect x="85.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="82" />
+      <rect x="109.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="83" />
+      <rect x="133.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="84" />
+      <rect x="157.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="85" />
+      <rect x="181.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="86" />
+      <rect x="205.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="87" />
+      <rect x="229.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="88" />
+      <rect x="253.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="89" />
+      <rect x="277.5" y="388.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="90" />
+      <rect x="61.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="91" />
+      <rect x="85.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="92" />
+      <rect x="109.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="93" />
+      <rect x="133.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="94" />
+      <rect x="157.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="95" />
+      <rect x="181.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="96" />
+      <rect x="205.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="97" />
+      <rect x="229.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="98" />
+      <rect x="253.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="99" />
+      <rect x="277.5" y="412.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" data-state="non-callable" data-subject="100" />
+    </g>
+    <g id="observation-legend">
+      <polygon points="47,468.5 56.5,478 47,487.5 37.5,478" fill="#D39B42" />
+      <text x="61" y="484" font-size="18.5" font-weight="400" text-anchor="start" fill="#173B57">Variant (15)</text>
+      <circle cx="182" cy="478" r="7.6" fill="#168A91" />
+      <text x="196" y="484" font-size="18.5" font-weight="400" text-anchor="start" fill="#173B57">Reference (45)</text>
+      <rect x="337.5" y="470.5" width="15" height="15" rx="2.5" fill="#BEC7CF" stroke="#64748B" stroke-width="1" />
+      <text x="359" y="484" font-size="18.5" font-weight="400" text-anchor="start" fill="#173B57">Non-callable (40)</text>
+    </g>
+  </g>
+  <g id="comparison-of-denominators">
+    <rect x="549" y="115" width="506" height="394" rx="16" fill="#FFFFFF" stroke="#EAF1F5" stroke-width="1.6" />
+    <rect x="549" y="115" width="506" height="54" rx="12" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+    <circle cx="573" cy="142.0" r="15" fill="#173B57" />
+    <text x="573" y="148.0" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+    <text x="597" y="149.66666666666666" font-size="23" font-weight="700" text-anchor="start" fill="#173B57">Comparison of denominators</text>
+    <rect x="567" y="192" width="226" height="286" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2" />
+    <rect x="574" y="199" width="212" height="61" rx="8" fill="#64748B" stroke="none" stroke-width="1.6" fill-opacity="0.11" />
+    <text x="680.0" y="224" font-size="22" font-weight="700" text-anchor="middle" fill="#173B57">
+      <tspan x="680.0" y="224">Eligible</tspan>
+      <tspan x="680.0" y="249">denominator</tspan>
+    </text>
+    <text x="680.0" y="310" font-size="36" font-weight="700" text-anchor="middle" fill="#173B57">15 / 100</text>
+    <text x="680.0" y="380" font-size="55" font-weight="700" text-anchor="middle" fill="#64748B">15%</text>
+    <text x="680.0" y="421.5" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">
+      <tspan x="680.0" y="421.5">All eligible</tspan>
+      <tspan x="680.0" y="446.5">subjects</tspan>
+    </text>
+    <rect x="811" y="192" width="226" height="286" rx="12" fill="#FFFFFF" stroke="#168A91" stroke-width="2" />
+    <rect x="818" y="199" width="212" height="61" rx="8" fill="#168A91" stroke="none" stroke-width="1.6" fill-opacity="0.11" />
+    <text x="924.0" y="224" font-size="22" font-weight="700" text-anchor="middle" fill="#173B57">
+      <tspan x="924.0" y="224">Callable</tspan>
+      <tspan x="924.0" y="249">denominator</tspan>
+    </text>
+    <text x="924.0" y="310" font-size="36" font-weight="700" text-anchor="middle" fill="#173B57">15 / 60</text>
+    <text x="924.0" y="380" font-size="55" font-weight="700" text-anchor="middle" fill="#168A91">25%</text>
+    <text x="924.0" y="409.0" font-size="20" font-weight="400" text-anchor="middle" fill="#173B57">
+      <tspan x="924.0" y="409.0">Subjects with</tspan>
+      <tspan x="924.0" y="434.0">definitive</tspan>
+      <tspan x="924.0" y="459.0">observations</tspan>
+    </text>
+  </g>
+  <rect x="25" y="532" width="1030" height="79" rx="13" fill="#EAF1F5" stroke="none" stroke-width="1.6" />
+  <text x="540.0" y="563" font-size="25" font-weight="700" text-anchor="middle" fill="#173B57">Same variant count. Different denominators.</text>
+  <text x="540.0" y="592" font-size="21" font-weight="400" text-anchor="middle" fill="#173B57">Non-callable observations must not be interpreted as reference alleles.</text>
+</svg>
