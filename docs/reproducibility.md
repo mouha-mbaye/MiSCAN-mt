@@ -60,7 +60,7 @@ The software and companion have separate version and archival identities.
 
 When reproducing a scientific result, identify the companion version and historical analytical configuration associated with that result rather than assuming that the latest software release reproduces every historical execution interface.
 
-Repository locations and persistent archival identifiers are provided through the corresponding release and citation information. The companion is distributed through [GitHub](https://github.com/mouha-mbaye/MiSCAN-mt-reproducibility) and [Zenodo](https://doi.org/10.5281/zenodo.24658596). The corresponding [software archive](https://doi.org/10.5281/zenodo.24658594) has a separate version DOI.
+Repository locations and persistent archival identifiers are provided through the corresponding release and citation information. The companion is distributed through [GitHub](https://github.com/mouha-mbaye/MiSCAN-mt-reproducibility) and [Zenodo](https://doi.org/10.5281/zenodo.24683979). The corresponding [software archive](https://doi.org/10.5281/zenodo.24683977) has a separate version DOI.
 
 ## 2. Levels of reproducibility
 
@@ -511,7 +511,7 @@ Two environment-specific adjustments were made to the isolation launcher during 
 
 These adjustments did not modify the companion, analytical source code, scientific configurations or archived inputs.
 
-The verified recalculation results therefore correspond to the original S04 companion content.
+The verified recalculation results therefore correspond to the original scientific companion snapshot.
 
 ## 9. Software verification and scientific evaluation
 
@@ -644,7 +644,7 @@ Use the manifest accompanying the specific companion release rather than a manif
 
 ### 11.2. Integrity before and after recalculation
 
-The companion used for recalculation verification matched the original S04 export.
+The companion used for recalculation verification matched the original scientific companion snapshot.
 
 The archived scientific inputs, configurations, source files and historical results were checked before and after execution.
 

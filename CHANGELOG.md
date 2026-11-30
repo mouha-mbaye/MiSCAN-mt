@@ -2,6 +2,18 @@
 
 This file documents notable changes in MiSCAN-mt.
 
+## 1.0.1
+
+### Documentation
+
+- Clarified terminology describing scientific reproducibility and the original companion snapshot.
+- Updated references to the corresponding scientific companion release.
+- Updated release and citation metadata.
+
+### Analytical scope
+
+- Analytical algorithms, configurations, reference resources and scientific results are unchanged.
+
 ## 1.0.0
 
 First stable public release of MiSCAN-mt.

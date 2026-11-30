@@ -6,7 +6,7 @@
 
 *NUMT- and callability-aware mitochondrial DNA analysis from Sanger sequencing data.*
 
-**Version 1.0.0 | MIT License | Linux x86_64 | Apptainer**
+**Version 1.0.1 | MIT License | Linux x86_64 | Apptainer**
 
 ## Overview
 
@@ -162,7 +162,7 @@ These checks establish technical functionality and concordance with historical p
 
 The synthetic benchmark datasets, archived analytical evidence, evaluation scripts and authorized result tables are organized in a separate scientific reproducibility package.
 
-See the [scientific reproducibility guide](docs/reproducibility.md) for the available evidence and reproduction scope. The software’s [scientific companion](https://github.com/mouha-mbaye/MiSCAN-mt-reproducibility) is distributed separately. Its [version DOI](https://doi.org/10.5281/zenodo.24658596) identifies the distributed evidence. The [software version DOI](https://doi.org/10.5281/zenodo.24658594) identifies this release.
+See the [scientific reproducibility guide](docs/reproducibility.md) for the available evidence and reproduction scope. The software’s [scientific companion](https://github.com/mouha-mbaye/MiSCAN-mt-reproducibility) is distributed separately. Its [version DOI](https://doi.org/10.5281/zenodo.24683979) identifies the distributed evidence. The [software version DOI](https://doi.org/10.5281/zenodo.24683977) identifies this release.
 
 ## Documentation
 

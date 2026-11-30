@@ -128,7 +128,7 @@ Apptainer 1.5.2 was used in the verified execution environment. This version is 
 
 ### 4.1. Option A — Use a supplied SIF image
 
-The MiSCAN-mt 1.0.0 source release provides the Apptainer recipe. The verified release-candidate SIF is retained locally and is not distributed with this release. To build an image, follow Option B.
+The MiSCAN-mt 1.0.1 source release provides the Apptainer recipe. The verified release-candidate SIF is retained locally and is not distributed with this release. To build an image, follow Option B.
 
 Store the image outside the software source tree.
 
